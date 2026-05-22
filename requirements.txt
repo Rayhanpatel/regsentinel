@@ -1,0 +1,12 @@
+# RegSentinel — pinned to versions validated on Python 3.12.7 (May 2026)
+claude-agent-sdk>=0.2.85
+anthropic>=0.104.1
+langfuse>=4.6.0
+chromadb>=1.5.9
+python-dotenv>=1.0.0
+pydantic>=2.6
+rich>=13.7
+pypdf>=4.2
+rank-bm25>=0.2.2
+pytest>=8.0
+pytest-asyncio>=0.23

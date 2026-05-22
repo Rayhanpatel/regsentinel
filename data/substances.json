@@ -1,0 +1,608 @@
+[
+  {
+    "cas": "7439-92-1",
+    "name": "Lead",
+    "synonyms": [
+      "Pb",
+      "lead metal"
+    ],
+    "ghs": [
+      "H360FD",
+      "H372",
+      "H410",
+      "H332",
+      "H302"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer",
+        "developmental",
+        "female_reproductive",
+        "male_reproductive"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "reach_restriction": {
+      "listed": true,
+      "note": "Lead and lead compounds restricted in various uses (e.g. consumer articles, PVC).",
+      "source": "REACH Annex XVII (Restrictions)"
+    },
+    "rohs": {
+      "restricted": true,
+      "limit": "0.1% by weight in EEE",
+      "source": "EU RoHS Directive 2011/65/EU (as amended)"
+    }
+  },
+  {
+    "cas": "80-05-7",
+    "name": "Bisphenol A",
+    "synonyms": [
+      "BPA",
+      "4,4'-isopropylidenediphenol"
+    ],
+    "ghs": [
+      "H360F",
+      "H317",
+      "H318",
+      "H335",
+      "H411"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "female_reproductive"
+      ],
+      "note": "Listed 2015 for female reproductive toxicity.",
+      "source": "OEHHA Proposition 65 List"
+    },
+    "reach_svhc": {
+      "listed": true,
+      "reason": "Toxic for reproduction (Cat 1B) and endocrine-disrupting properties.",
+      "source": "ECHA REACH Candidate List of SVHCs (Art. 59)"
+    }
+  },
+  {
+    "cas": "50-00-0",
+    "name": "Formaldehyde",
+    "synonyms": [
+      "methanal",
+      "formalin"
+    ],
+    "ghs": [
+      "H350",
+      "H301",
+      "H311",
+      "H331",
+      "H314",
+      "H317",
+      "H341"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "clp": {
+      "note": "Harmonised classification Carc. 1B, Muta. 2.",
+      "source": "EU CLP harmonised classification (Annex VI, Reg. 1272/2008)"
+    }
+  },
+  {
+    "cas": "71-43-2",
+    "name": "Benzene",
+    "synonyms": [
+      "benzol"
+    ],
+    "ghs": [
+      "H225",
+      "H304",
+      "H315",
+      "H319",
+      "H340",
+      "H350",
+      "H372"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer",
+        "developmental",
+        "male_reproductive"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "reach_restriction": {
+      "listed": true,
+      "note": "Restricted as a substance and in mixtures/articles above 0.1% w/w.",
+      "source": "REACH Annex XVII (Restrictions)"
+    }
+  },
+  {
+    "cas": "108-88-3",
+    "name": "Toluene",
+    "synonyms": [
+      "methylbenzene"
+    ],
+    "ghs": [
+      "H225",
+      "H304",
+      "H315",
+      "H336",
+      "H361d",
+      "H373"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "developmental"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    }
+  },
+  {
+    "cas": "100-42-5",
+    "name": "Styrene",
+    "synonyms": [
+      "vinylbenzene",
+      "ethenylbenzene"
+    ],
+    "ghs": [
+      "H226",
+      "H315",
+      "H319",
+      "H332",
+      "H361d",
+      "H372",
+      "H411"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer"
+      ],
+      "note": "Listed 2016.",
+      "source": "OEHHA Proposition 65 List"
+    }
+  },
+  {
+    "cas": "117-81-7",
+    "name": "Bis(2-ethylhexyl) phthalate",
+    "synonyms": [
+      "DEHP",
+      "di(2-ethylhexyl) phthalate"
+    ],
+    "ghs": [
+      "H360FD"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer",
+        "developmental",
+        "male_reproductive"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "reach_svhc": {
+      "listed": true,
+      "reason": "Toxic for reproduction (Cat 1B); endocrine disruptor.",
+      "source": "ECHA REACH Candidate List of SVHCs (Art. 59)"
+    },
+    "reach_authorisation": {
+      "listed": true,
+      "note": "On the Authorisation List (Annex XIV).",
+      "source": "REACH Annex XIV (Authorisation List)"
+    }
+  },
+  {
+    "cas": "84-74-2",
+    "name": "Dibutyl phthalate",
+    "synonyms": [
+      "DBP"
+    ],
+    "ghs": [
+      "H360FD",
+      "H318",
+      "H411"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "developmental"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "reach_svhc": {
+      "listed": true,
+      "reason": "Toxic for reproduction (Cat 1B).",
+      "source": "ECHA REACH Candidate List of SVHCs (Art. 59)"
+    },
+    "reach_authorisation": {
+      "listed": true,
+      "note": "On the Authorisation List (Annex XIV).",
+      "source": "REACH Annex XIV (Authorisation List)"
+    }
+  },
+  {
+    "cas": "335-67-1",
+    "name": "Perfluorooctanoic acid",
+    "synonyms": [
+      "PFOA",
+      "C8"
+    ],
+    "ghs": [
+      "H351",
+      "H360",
+      "H362",
+      "H372",
+      "H318",
+      "H332",
+      "H302"
+    ],
+    "pfas": true,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer",
+        "developmental"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "reach_svhc": {
+      "listed": true,
+      "reason": "PBT/vPvB; toxic for reproduction; carcinogenic.",
+      "source": "ECHA REACH Candidate List of SVHCs (Art. 59)"
+    },
+    "stockholm": {
+      "listed": true,
+      "note": "Listed as a Persistent Organic Pollutant (Annex A).",
+      "source": "Stockholm Convention on POPs"
+    }
+  },
+  {
+    "cas": "1763-23-1",
+    "name": "Perfluorooctanesulfonic acid",
+    "synonyms": [
+      "PFOS"
+    ],
+    "ghs": [
+      "H351",
+      "H360",
+      "H362",
+      "H372",
+      "H302",
+      "H332"
+    ],
+    "pfas": true,
+    "reach_restriction": {
+      "listed": true,
+      "note": "Restricted; also a listed POP.",
+      "source": "REACH Annex XVII (Restrictions)"
+    },
+    "stockholm": {
+      "listed": true,
+      "note": "Listed as a Persistent Organic Pollutant (Annex B).",
+      "source": "Stockholm Convention on POPs"
+    }
+  },
+  {
+    "cas": "12001-29-5",
+    "name": "Chrysotile asbestos",
+    "synonyms": [
+      "white asbestos",
+      "asbestos"
+    ],
+    "ghs": [
+      "H350",
+      "H372"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "reach_restriction": {
+      "listed": true,
+      "note": "Asbestos fibres banned/restricted.",
+      "source": "REACH Annex XVII (Restrictions)"
+    }
+  },
+  {
+    "cas": "7440-43-9",
+    "name": "Cadmium",
+    "synonyms": [
+      "Cd"
+    ],
+    "ghs": [
+      "H350",
+      "H341",
+      "H361fd",
+      "H330",
+      "H372",
+      "H410"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer",
+        "developmental",
+        "male_reproductive"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "rohs": {
+      "restricted": true,
+      "limit": "0.01% by weight in EEE",
+      "source": "EU RoHS Directive 2011/65/EU (as amended)"
+    },
+    "reach_restriction": {
+      "listed": true,
+      "note": "Cadmium restricted in plastics, brazing fillers, jewellery.",
+      "source": "REACH Annex XVII (Restrictions)"
+    }
+  },
+  {
+    "cas": "7439-97-6",
+    "name": "Mercury",
+    "synonyms": [
+      "Hg",
+      "quicksilver"
+    ],
+    "ghs": [
+      "H330",
+      "H360D",
+      "H372",
+      "H410"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "developmental"
+      ],
+      "note": "Mercury and mercury compounds.",
+      "source": "OEHHA Proposition 65 List"
+    },
+    "rohs": {
+      "restricted": true,
+      "limit": "0.1% by weight in EEE",
+      "source": "EU RoHS Directive 2011/65/EU (as amended)"
+    }
+  },
+  {
+    "cas": "18540-29-9",
+    "name": "Chromium(VI) compounds",
+    "synonyms": [
+      "hexavalent chromium",
+      "Cr(VI)",
+      "chromium 6"
+    ],
+    "ghs": [
+      "H350",
+      "H340",
+      "H372",
+      "H317",
+      "H410"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "rohs": {
+      "restricted": true,
+      "limit": "0.1% by weight in EEE",
+      "source": "EU RoHS Directive 2011/65/EU (as amended)"
+    },
+    "reach_authorisation": {
+      "listed": true,
+      "note": "Several Cr(VI) compounds on the Authorisation List.",
+      "source": "REACH Annex XIV (Authorisation List)"
+    }
+  },
+  {
+    "cas": "79-06-1",
+    "name": "Acrylamide",
+    "synonyms": [
+      "2-propenamide"
+    ],
+    "ghs": [
+      "H350",
+      "H340",
+      "H361f",
+      "H301",
+      "H372",
+      "H332",
+      "H312",
+      "H315",
+      "H317",
+      "H319"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer",
+        "male_reproductive",
+        "developmental"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "reach_svhc": {
+      "listed": true,
+      "reason": "Carcinogenic (1B) and mutagenic (1B).",
+      "source": "ECHA REACH Candidate List of SVHCs (Art. 59)"
+    }
+  },
+  {
+    "cas": "7440-38-2",
+    "name": "Arsenic (inorganic)",
+    "synonyms": [
+      "As"
+    ],
+    "ghs": [
+      "H350",
+      "H331",
+      "H301",
+      "H410"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer",
+        "developmental"
+      ],
+      "note": "Arsenic (inorganic arsenic compounds).",
+      "source": "OEHHA Proposition 65 List"
+    }
+  },
+  {
+    "cas": "79-01-6",
+    "name": "Trichloroethylene",
+    "synonyms": [
+      "TCE",
+      "trichloroethene"
+    ],
+    "ghs": [
+      "H350",
+      "H341",
+      "H315",
+      "H319",
+      "H336",
+      "H412"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "tsca": {
+      "note": "EPA finalized risk management; certain uses being phased out under TSCA Section 6.",
+      "source": "US EPA TSCA"
+    }
+  },
+  {
+    "cas": "75-09-2",
+    "name": "Dichloromethane",
+    "synonyms": [
+      "methylene chloride",
+      "DCM"
+    ],
+    "ghs": [
+      "H351",
+      "H315",
+      "H319",
+      "H335",
+      "H336",
+      "H373"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    },
+    "tsca": {
+      "note": "EPA restricted consumer/most commercial uses under TSCA Section 6.",
+      "source": "US EPA TSCA"
+    }
+  },
+  {
+    "cas": "123-91-1",
+    "name": "1,4-Dioxane",
+    "synonyms": [
+      "dioxane"
+    ],
+    "ghs": [
+      "H225",
+      "H319",
+      "H335",
+      "H351"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    }
+  },
+  {
+    "cas": "75-01-4",
+    "name": "Vinyl chloride",
+    "synonyms": [
+      "chloroethene",
+      "VCM"
+    ],
+    "ghs": [
+      "H224",
+      "H350",
+      "H280",
+      "H340"
+    ],
+    "pfas": false,
+    "prop65": {
+      "listed": true,
+      "endpoints": [
+        "cancer"
+      ],
+      "source": "OEHHA Proposition 65 List"
+    }
+  },
+  {
+    "cas": "7732-18-5",
+    "name": "Water",
+    "synonyms": [
+      "dihydrogen monoxide",
+      "H2O"
+    ],
+    "ghs": [],
+    "pfas": false
+  },
+  {
+    "cas": "7647-14-5",
+    "name": "Sodium chloride",
+    "synonyms": [
+      "table salt",
+      "NaCl"
+    ],
+    "ghs": [],
+    "pfas": false
+  },
+  {
+    "cas": "77-92-9",
+    "name": "Citric acid",
+    "synonyms": [
+      "2-hydroxypropane-1,2,3-tricarboxylic acid"
+    ],
+    "ghs": [
+      "H319"
+    ],
+    "pfas": false
+  }
+]

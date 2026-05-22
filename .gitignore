@@ -1,0 +1,24 @@
+# Secrets — never commit
+.env
+*.env
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Vector store / local data artifacts
+.chroma/
+chroma_db/
+*.sqlite3
+
+# OS
+.DS_Store
+
+# Langfuse / logs
+*.log
+runs/
