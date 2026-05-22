@@ -12,6 +12,7 @@ from __future__ import annotations
 
 # --- GHS hazard statement codes (UN GHS / EU CLP standard text) -----------
 H_CODES: dict[str, str] = {
+    "H220": "Extremely flammable gas",
     "H224": "Extremely flammable liquid and vapour",
     "H225": "Highly flammable liquid and vapour",
     "H226": "Flammable liquid and vapour",
@@ -182,7 +183,7 @@ SUBSTANCES: list[dict] = [
     },
     {
         "cas": "75-01-4", "name": "Vinyl chloride", "synonyms": ["chloroethene", "VCM"],
-        "ghs": ["H224", "H350", "H280", "H340"], "pfas": False,
+        "ghs": ["H220", "H350", "H280", "H340"], "pfas": False,
         "prop65": {"listed": True, "endpoints": ["cancer"], "source": S_PROP65},
     },
     # --- Negative controls (not listed) — important for honest "no" answers ---
